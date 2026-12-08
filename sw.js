@@ -1,5 +1,5 @@
 /* Senet — offline efter första besöket. */
-const CACHE = 'varlden-senet-v1';
+const CACHE = 'varlden-senet-v2';
 const ASSETS = ["./","index.html","bas.css","ram.js","info.js","app.js","kotten.js","kotten/hej-utan.svg","sma-ljud.js","larare.html","manifest.webmanifest","icon-180.png","icon-512.png"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
