@@ -1,0 +1,25 @@
+{
+  "name": "Senet",
+  "short_name": "Senet",
+  "description": "Kasta pinnarna, hoppa förbi och akta dig för vattnet – senet från det gamla Egypten. Spela mot Kotten.",
+  "lang": "sv",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#efe6d2",
+  "theme_color": "#efe6d2",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
